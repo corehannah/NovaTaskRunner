@@ -1,0 +1,9 @@
+# OrbitTrack scratch files
+*.log
+node_modules/
+dist/
+coverage/
+.env.local
+tmp/
+.DS_Store
+AGENTS.md

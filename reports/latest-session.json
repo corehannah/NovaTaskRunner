@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2022-07-10T11:21:12.325Z",
+  "insights": [
+    {
+      "title": "byteNomad signals charting a slow climb back from the devnet",
+      "description": "Their last 5 moves stay casual but closely watched.",
+      "tone": "casual",
+      "strengthScore": 9
+    },
+    {
+      "title": "ridgeRunner signals let a DAO vote breathe for a day",
+      "description": "Their last 27 moves stay speculative but closely watched.",
+      "tone": "speculative",
+      "strengthScore": 11
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": "2022-07-09T18:45:32.000Z",
+      "summary": "lunarSaver caught a dusting of gas refunds.",
+      "impact": "noticeable"
+    },
+    {
+      "timestamp": "2022-07-09T22:11:05.000Z",
+      "summary": "ridgeRunner let a DAO vote breathe for a day.",
+      "impact": "quiet"
+    }
+  ]
+}
